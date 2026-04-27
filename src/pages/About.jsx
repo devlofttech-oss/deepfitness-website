@@ -11,6 +11,7 @@ import imgTrainerSanjay from '../assets/trainers/sanjay.jpeg';
 import imgTrainerPramod from '../assets/trainers/pramodh head coach.jpeg';
 import imgTrainerVivek from '../assets/trainers/vivek.jpeg';
 import imgTrainerArjun from '../assets/trainers/Arjun.jpeg';
+import imgTrainerSunilRishi from '../assets/trainers/sunil-rishi.jpeg';
 
 export default function About() {
   return (
@@ -118,7 +119,7 @@ export default function About() {
               <h2 className="text-5xl font-black tracking-tighter uppercase">Training Team</h2>
             </div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
             {/* Trainer 1 */}
             <div className="group animate-fade-up delay-100">
               <div className="relative overflow-hidden rounded-xl aspect-[4/5] mb-6">
@@ -165,6 +166,18 @@ export default function About() {
               <div className="space-y-1">
                 <p className="text-sm text-on-surface-variant"><span className="font-bold text-on-surface">EXP:</span> Elite Trainer</p>
                 <p className="text-sm text-on-surface-variant"><span className="font-bold text-on-surface">SPEC:</span> HIIT & Conditioning</p>
+              </div>
+            </div>
+            {/* Trainer 5 */}
+            <div className="group animate-fade-up delay-400">
+              <div className="relative overflow-hidden rounded-xl aspect-[4/5] mb-6">
+                <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 object-[center_top]" src={imgTrainerSunilRishi}/>
+              </div>
+              <h3 className="text-2xl font-black uppercase tracking-tighter">Sunil Rishi</h3>
+              <p className="text-primary font-bold text-xs uppercase tracking-widest mb-3">Certified Dance Fitness Trainer</p>
+              <div className="space-y-1">
+                <p className="text-sm text-on-surface-variant"><span className="font-bold text-on-surface">EXP:</span> 2 Years</p>
+                <p className="text-sm text-on-surface-variant"><span className="font-bold text-on-surface">SPEC:</span> Nonstop Music Workout</p>
               </div>
             </div>
           </div>

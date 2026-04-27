@@ -58,6 +58,14 @@ export default function Navbar() {
         {/* Desktop Right + Mobile Hamburger */}
         <div className="flex items-center gap-3">
           <a
+            href="https://erp.deepfitness.in/login"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden md:block bg-neutral-900 text-white font-bold uppercase text-xs px-5 py-2.5 rounded hover:bg-neutral-700 transition-all shadow whitespace-nowrap"
+          >
+            ERP
+          </a>
+          <a
             href={`https://wa.me/${whatsappNumber}?text=Hi, am interested in joining your gym`}
             target="_blank"
             rel="noopener noreferrer"
@@ -104,6 +112,15 @@ export default function Navbar() {
               <span className="material-symbols-outlined text-base">chevron_right</span>
             </Link>
           ))}
+          <a
+            href="https://erp.deepfitness.in/login"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-between w-full px-4 py-3 rounded-xl text-sm font-black uppercase tracking-wider bg-neutral-900 text-white"
+          >
+            ERP
+            <span className="material-symbols-outlined text-base">open_in_new</span>
+          </a>
           <div className="pt-3 pb-1 flex gap-3">
             <a
               href={`tel:+${phoneNumber}`}
