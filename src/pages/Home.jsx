@@ -1,4 +1,4 @@
-import heroAthlete from '../assets/hero_athlete.png';
+import heroAthlete from '../assets/hero-deepfitness.png';
 import FaqSection from '../components/FaqSection';
 import imgHome1 from '../assets/home/IMG20260408193301.jpg';
 import imgHome2 from '../assets/home/IMG20260408193607.jpg';
