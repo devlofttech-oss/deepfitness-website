@@ -42,6 +42,18 @@ export default function Footer() {
       
       {/* Copyright */}
       <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-neutral-200/10 text-center pb-20 md:pb-0">
+        {/* Legal pages for the Deep Fitness app, served as static files
+            from public/legal/ (plain links: the site uses a HashRouter). */}
+        <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-4">
+          {[
+            ['Privacy Policy', '/legal/privacy-policy.html'],
+            ['Terms', '/legal/terms-of-service.html'],
+            ['Delete Account', '/legal/account-deletion.html'],
+            ['App Support', '/legal/support.html'],
+          ].map(([label, href]) => (
+            <a key={href} href={href} className="font-['Space_Grotesk'] text-xs font-medium tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors">{label}</a>
+          ))}
+        </nav>
         <div className="font-['Space_Grotesk'] text-xs font-medium tracking-widest uppercase text-neutral-400">© 2026 DEEP FITNESS.</div>
         <div className="font-['Space_Grotesk'] text-xs font-medium tracking-widest uppercase text-neutral-400 mt-2">Developed by <a href="https://www.devlofttech.com/" target="_blank" rel="noopener noreferrer" className="text-[#ffff00] font-bold hover:text-yellow-400 transition-colors">Devloft Technologies</a></div>
       </div>
